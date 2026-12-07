@@ -1,7 +1,7 @@
 {
     "compilerOptions": {
         "target": "es2025",
-        "module": "commonjs",
+        "module": "Node16",
         "lib": ["es2025"],
         "outDir": "./dist",
         "rootDir": "./src",
@@ -10,7 +10,7 @@
         "skipLibCheck": true,
         "forceConsistentCasingInFileNames": true,
         "resolveJsonModule": true,
-        "moduleResolution": "node",
+        "moduleResolution": "Node16",
         "declaration": true,
         "declarationMap": true,
         "sourceMap": true
